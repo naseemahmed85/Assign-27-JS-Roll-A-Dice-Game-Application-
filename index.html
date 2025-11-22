@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll A Dice Game Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="leaderBoardModal" class="modalOff">
+        <div id="modal">
+            <h1 class="heading1" style="text-align: center;">LeaderBoard</h1>
+            <ul>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+    </div>
+    <div id="main">
+        <button id="leaderboardBtn">LeaderBoard</button>
+        <div id="mainBox">
+            <div class="player" id="player1">
+                <div class="detailsAndTotalScore">
+                <h3 id="player1Name">Player 1</h3>
+                <h1 id="player1TotalScoreUI">0</h1>
+                </div>
+                <div class="turnScore">
+                    <p>Current</p>
+                    <p id="player1CurrentScoreUI">0</p>
+                </div>
+            </div>
+            <div class="player" id="player2">
+                <div class="detailsAndTotalScore">
+                <h3 id="player2Name">Player 2</h3>
+                <h1 id="player2TotalScoreUI">0</h1>
+                </div>
+                <div class="turnScore">
+                    <p>Current</p>
+                    <p id="player2CurrentScoreUI">0</p>
+                </div>
+            </div>
+            <div id="centerArea">
+                <button class="btn" id="resetGame" onclick="newGameHandler()">New Game</button>
+                <div class="image">
+                    <img src="" alt="">
+                </div>
+                <button class="btn" id="rollDice" onclick="rollDiceHandler()">Roll Dice</button>
+                <button class="btn" id="hollDice" onclick="holdDiceHandler()">Hold Dice</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

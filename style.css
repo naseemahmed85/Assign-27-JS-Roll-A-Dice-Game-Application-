@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    background-image: linear-gradient(45deg, #b3282f, #6b3074);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#mainBox {
+    width: 60%;
+    height: 60%;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+    display: flex;
+    position: relative;
+}
+
+.player {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#player1 {
+    background-color: #d9a3b0;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+#player2 {
+    background-color: #ad6e8d; 
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.active {
+    background-color: #d9a3b0;
+}
+
+.detailsAndTotalScore {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.detailsAndTotalScore {
+    font-size: 40px;
+}
+
+.detailsAndTotalScore h1 {
+    font-size: 100px;
+}
+
+.turnScore {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #bf2e57;
+    padding: 10px 20px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.50);
+}
+
+#centerArea {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around; 
+    position: absolute;
+    height: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.image {
+    width: 100px;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    /* height: 100px; */
+}
+
+.btn {
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    padding: 8px 15px;
+    font-size: 18px;
+}
+
+.btn:hover {
+    cursor: pointer;
+    transition: all ease 0.5s;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.50);
+    background-image: linear-gradient(45deg, #b3282f, #6b3074);
+    color: white;
+    font-weight: bold;
+}
+
+#leaderboardBtn {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    padding: 20px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#leaderboardBtn:hover {
+    cursor: pointer;
+    transition: all ease 0.6s;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.50);
+    background-image: linear-gradient(45deg, #b3282f, #6b3074);
+    color: white;
+    font-weight: bold;
+}
+
+#leaderBoardModal {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#modal {
+    background-color: white;
+    height: 60%;
+    width: 60%;
+    border-radius: 5px;
+    max-height: 400px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.modalOff {
+    display: none !important;
+}
+
+.heading1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    border-bottom: 6px solid black;
+    position: sticky;
+    top: 0;              /* Fixed at top */
+    z-index: 10;
+    background-color: white; 
+}
+
+
+ul li {
+    width: 100%;
+    height: 81px;
+    background-color: #b3282f;
+    border-bottom: 6px solid black;
+    box-shadow: px px 40px px rgba(0,0,0,0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 25px;
+}
+
+
+/* ——— YOUR ORIGINAL CSS REMAINS SAME ——— */
+
+
+/* ——— RESPONSIVE SECTION BELOW ——— */
+
+/* Tablet screens */
+@media (max-width: 992px) {
+    #mainBox {
+        width: 80%;
+        height: 70%;
+    }
+
+    .detailsAndTotalScore h1 {
+        font-size: 70px;
+    }
+
+    .detailsAndTotalScore h3 {
+        font-size: 30px;
+    }
+
+    .turnScore {
+        font-size: 22px;
+        padding: 8px 15px;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    #main {
+        padding: 10px;
+    }
+
+    #mainBox {
+        width: 100%;
+        height: auto;
+        flex-direction: column;      /* Players column me */
+        padding: 20px 0;
+    }
+
+    .player {
+        width: 100%;
+        padding: 15px 0;
+    }
+
+    #centerArea {
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: translate(0, 0); 
+        width: 100%;
+        margin-top: 15px;
+        gap: 10px;
+    }
+
+    .image {
+    width: 100%;
+    display: flex;
+    justify-content: center;   /* Horizontal center */
+    align-items: center;       /* Vertical center (if needed) */
+    margin: 15px 0;
+}
+
+    .image img {
+        width: 80px;
+    }
+
+    .btn {
+        width: 80%;
+        font-size: 18px;
+        padding: 10px;
+        align-self: center;
+    }
+
+    .detailsAndTotalScore h1 {
+        font-size: 55px;
+    }
+
+    .detailsAndTotalScore h3 {
+        font-size: 24px;
+    }
+
+    .turnScore {
+        font-size: 20px;
+        padding: 8px 12px;
+    }
+}
+
+/* Ultra small screens */
+@media (max-width: 400px) {
+
+    .detailsAndTotalScore h1 {
+        font-size: 45px;
+    }
+    
+    .detailsAndTotalScore h3 {
+        font-size: 18px;
+    }
+    
+    .turnScore {
+        font-size: 18px;
+        padding: 5px 10px;
+    }
+
+    .btn {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .image {
+    width: 100%;
+    display: flex;
+    justify-content: center;   /* Horizontal center */
+    align-items: center;       /* Vertical center (if needed) */
+    margin: 15px 0;
+}
+
+    .image img {
+        width: 60px;
+    }
+}
